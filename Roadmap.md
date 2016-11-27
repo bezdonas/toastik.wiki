@@ -2,7 +2,7 @@
 + Setup evnironment:
     + ~~Tests~~
     + ~~Dev flow with demo~~
-    + Builds npm package, bower package, plain js-dist
+    + ~~Builds npm package~~, bower package, plain js-dist
 + README.MD
     + General description
     + Installation guide
