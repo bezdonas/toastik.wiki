@@ -7,6 +7,7 @@
     + ~~General description~~
     + ~~Installation guide~~
     + ~~Desired API in README.md~~
+    + Design desired configuration api
 
 ## Development
 + Test and workaround different import formats
