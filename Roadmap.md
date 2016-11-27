@@ -1,4 +1,4 @@
-# Initial setup
+## Initial setup
 + Setup evnironment:
     + Tests
     + Dev flow with demo
@@ -8,13 +8,17 @@
     + Installation guide
     + Desired API in README.md
 
-# Development
+## Development
 + Basic entry-point
 + Configuration class
 + Styles class
 + Working bare-bones core
 
-# Features
+## Features
 + Closer button
 + More configurable control over animations
 + More configurable styling
+
+## Other
++ More appealing demo-page, with toastik-generator form
++ Deploy demo at bezdonas.github.io/toastik
