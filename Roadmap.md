@@ -24,5 +24,6 @@
 ## Other
 + Bower package
 + Export as global variable (for oldies)
++ CDN?
 + More appealing demo-page, with toastik-generator form
 + Deploy demo at bezdonas.github.io/toastik
