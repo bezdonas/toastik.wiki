@@ -9,6 +9,8 @@
     + ~~Desired API in README.md~~
 
 ## Development
++ Test and workaround different import formats
++ TDD!
 + Basic entry-point
 + Configuration class
 + Styles class
