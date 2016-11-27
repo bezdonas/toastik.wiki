@@ -1,9 +1,9 @@
 ## Initial setup
-+ Setup evnironment:
++ ~~Setup evnironment:~~
     + ~~Tests~~
     + ~~Dev flow with demo~~
     + ~~Builds npm package~~
-+ README.MD
++ ~~README.MD~~
     + ~~General description~~
     + ~~Installation guide~~
     + ~~Desired API in README.md~~
