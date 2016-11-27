@@ -13,6 +13,8 @@
 + Configuration class
 + Styles class
 + Working bare-bones core
++ Update docs
++ Release
 
 ## Features
 + Closer button
