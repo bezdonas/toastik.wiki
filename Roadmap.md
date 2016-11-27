@@ -2,7 +2,7 @@
 + Setup evnironment:
     + ~~Tests~~
     + ~~Dev flow with demo~~
-    + ~~Builds npm package~~, bower package, plain js-dist
+    + ~~Builds npm package~~
 + README.MD
     + General description
     + Installation guide
@@ -20,5 +20,7 @@
 + More configurable styling
 
 ## Other
++ Bower package
++ Export as global variable (for oldies)
 + More appealing demo-page, with toastik-generator form
 + Deploy demo at bezdonas.github.io/toastik
