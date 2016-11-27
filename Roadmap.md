@@ -4,9 +4,9 @@
     + ~~Dev flow with demo~~
     + ~~Builds npm package~~
 + README.MD
-    + General description
-    + Installation guide
-    + Desired API in README.md
+    + ~~General description~~
+    + ~~Installation guide~~
+    + ~~Desired API in README.md~~
 
 ## Development
 + Basic entry-point
