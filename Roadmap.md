@@ -13,20 +13,18 @@
 + Test and workaround different import formats
 + TDD!
 + Basic entry-point
-+ Configuration class
-+ Styles class
++ Configuration
++ Styles (css modules?)
 + Working bare-bones core
 + Update docs
 + Release
 
-## Features
+## After-release features
 + Closer button
-+ More configurable control over animations
-+ More configurable styling
-
-## Other
 + Bower package
-+ Export as global variable (for oldies)
++ Export as global variable (for oldies, maybe for all?)
 + CDN?
 + More appealing demo-page, with toastik-generator form
 + Deploy demo at bezdonas.github.io/toastik
++ More configurable control over animations?
++ More configurable styling?
