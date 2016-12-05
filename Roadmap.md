@@ -10,7 +10,7 @@
     + Design desired configuration api
 
 ## Development
-+ Test and workaround different import formats
++ Test and workaround different import formats (try brunch)
 + TDD!
 + Working bare-bones, slightly configurable beta
 + Update docs
